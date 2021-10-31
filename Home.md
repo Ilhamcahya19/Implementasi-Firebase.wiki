@@ -120,7 +120,7 @@ pembuatan fitur save/load user progress pada cloud bertujuan agar player bisa me
 ![Class Diagram](https://i.ibb.co/b3CrZ6W/Tdd.png)
 <a name="acd"><a>
 ## 4.2 **Activity Diagram**
-![Activity Diagram]()
+![Activity Diagram](https://i.ibb.co/zPsWMhL/diagramnieea.png)
 
 <a name="ad"><a>
 # 5. **Administrative Data**
