@@ -117,7 +117,7 @@ pembuatan fitur save/load user progress pada cloud bertujuan agar player bisa me
 # 4. **Technical Design**
 <a name="cd"><a>
 ## 4.1 **Class Diagram**
-![Class Diagram](https://i.ibb.co/qrtmp2t/tdd2.png)
+![Class Diagram](https://i.ibb.co/5Bzp85B/Untitled-Diagram-drawio.png)
 <a name="acd"><a>
 ## 4.2 **Activity Diagram**
 ![Activity Diagram](https://i.ibb.co/b3CrZ6W/Tdd.png)
@@ -141,10 +141,10 @@ pembuatan fitur save/load user progress pada cloud bertujuan agar player bisa me
 <a name="gmm"><a>
 ###  6.1 **Game Manager Module**
 ###    6.1.1 **Description**
-Modul ini untuk mengatur bagaimana mekanisme dalam game seperti kontrol achevement,menambah gold,mengoleksi koin setiap tap, mengoleksi koin setiap satuan waktu Modul ini terdiri dari script gameManager.cs
+Modul ini AchivmentController digunakan untuk mnambahkan hadiah setlah membuka level selanjutnya edangkan ResourcController di gunakan untuk membuka level-level yang ada di dalam game terebut AchivementController.cs ResourceController.cs
 Script GameManager.cs
 ###    6.1.2 **How to Use**
-jika terdapat dimana kondisi jumlah koin perlu ditambah maka harus di panggil menggunakan script game manager ke dalam script lain
+jika terdapat dimana kondisi membuka level selanjutnya maka kita akan mendapatkan bonus coin dari stelah membuka level selanjutnya.
 
 <a name="on"><a>
 # 7. **Other Notes**
